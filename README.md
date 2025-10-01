@@ -8,4 +8,4 @@ I'm a Junior at Standley Lake High School, who is also doing the computer scienc
 - Learning how to use the Python language at Warren Tech using VS Code
 - Learning how to use the Linux operating system
 - Learning how to safely do cybersecurity
-- Learning webste development
+- Learning website development
